@@ -1,0 +1,18 @@
+{
+  "name": "collaborate-dev",
+  "description": "Plugins for collaborate.dev — a shared desktop for agent work.",
+  "owner": {
+    "name": "Collaborative Computing"
+  },
+  "plugins": [
+    {
+      "name": "collaborate-dev",
+      "source": ".",
+      "description": "A shared desktop for agent work. Artifacts, diagrams, and notes your team and your agents build on together, live — no local server, no account.",
+      "version": "0.1.0",
+      "homepage": "https://collaborate.dev",
+      "category": "collaboration",
+      "tags": ["desktop", "canvas", "whiteboard", "html-preview", "notes", "diagrams", "team"]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "collaborate-dev",
+  "displayName": "collaborate.dev",
+  "description": "A shared desktop for agent work. Claude Code builds artifacts, diagrams, and notes on a live collaborate.dev desktop that you, your team, and your agents work on together.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Collaborative Computing"
+  },
+  "homepage": "https://collaborate.dev",
+  "repository": "https://github.com/collaborativecomputing-ai/collaborate-dev-plugin",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "claude-code-plugin",
+    "agent",
+    "desktop",
+    "artifacts",
+    "canvas",
+    "whiteboard",
+    "html-preview",
+    "notes",
+    "diagrams",
+    "collaboration",
+    "team",
+    "workspace"
+  ]
+}
