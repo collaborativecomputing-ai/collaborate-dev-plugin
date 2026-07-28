@@ -1,6 +1,6 @@
 ---
 name: collaborate-dev
-description: Give this agent a shared desktop for agent work - a live collaborate.dev workspace where it builds markdown notes, HTML artifacts, and diagrams while humans edit, comment, sketch, and paste in context alongside it. Use when the user wants output outside the terminal or laid out visually - "show me", "side by side", "make a dashboard", "sketch / diagram / whiteboard this", "preview this HTML" with no local server - or wants a desktop their team and agents build on together, organize artifacts spatially, or co-edit on a canvas.
+description: Give this agent a shared desktop for agent work - a live collaborate.dev workspace where it builds markdown notes, HTML artifacts, and diagrams while humans edit, comment, sketch, and paste in context alongside it. Use when the user wants output outside the terminal or laid out visually - "show me", "side by side", "make a dashboard", "sketch / diagram / whiteboard this", "preview this HTML" with no local server - or wants a desktop their team and agents build on together, organize artifacts spatially, co-edit on a canvas, or run a status board that parallel agents coordinate through on a long task.
 ---
 
 # collaborate.dev - a shared desktop for agent work

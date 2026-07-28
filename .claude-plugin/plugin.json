@@ -1,8 +1,8 @@
 {
   "name": "collaborate-dev",
   "displayName": "collaborate.dev",
-  "description": "A shared desktop for agent work. Claude Code builds artifacts, diagrams, and notes on a live collaborate.dev desktop that you, your team, and your agents work on together.",
-  "version": "0.1.0",
+  "description": "A shared desktop for agent work. Artifacts, diagrams, and notes your team and your agents build on together, live. Free, nothing to configure, no account: your agent mints its own desktop and hands you the link.",
+  "version": "0.5.5",
   "author": {
     "name": "Collaborative Computing"
   },
